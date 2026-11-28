@@ -1,16 +1,38 @@
-## Hi there 👋
+## Hi, I'm aditwijaya98 👋
 
-<!--
-**aditwijaya98/aditwijaya98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Making data workflows reproducible from laptop to production. Based in Berlin.
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td valign="top" width="58%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Growing a collection of single-purpose web tools
+- 🧪 Testing edge cases before they reach production
+- 🤝 Happy to collaborate on indie tools and libraries
+- ✨ Focused on speed, clarity, and zero bloat
+
+![LARAVEL](https://img.shields.io/badge/LARAVEL-14b8a6?style=for-the-badge) ![MYSQL](https://img.shields.io/badge/MYSQL-14b8a6?style=for-the-badge) ![LIVEWIRE](https://img.shields.io/badge/LIVEWIRE-14b8a6?style=for-the-badge) ![PHP](https://img.shields.io/badge/PHP-14b8a6?style=for-the-badge)
+
+</td>
+<td valign="top" width="42%">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aditwijaya98&theme=github_dark" alt="aditwijaya98 GitHub stats" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aditwijaya98&theme=github_dark" alt="Contribution graph" />
+
+</td>
+</tr>
+</table>
+
+<img width="420" src="https://streak-stats.demolab.com/?user=aditwijaya98&theme=merko&hide_border=true&background=0D1117&ring=14b8a6&fire=14b8a6&currStreakLabel=14b8a6" alt="aditwijaya98 streak" />
+
+#### Currently
+
+- 🐛 chasing a race condition that only happens on Fridays
+- 🍜 hunting for the best ramen spot in town
+- 🎧 debugging with lo-fi beats on
+
+---
+
+![Followers](https://img.shields.io/github/followers/aditwijaya98?style=flat-square&logo=github&label=Followers&color=181717) [![GitHub](https://img.shields.io/badge/GITHUB-%40ADITWIJAYA98-14b8a6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aditwijaya98)
+
+<sub>Reach out if you want to collaborate on something small and useful.</sub>
